@@ -88,7 +88,7 @@ Every week of China's People's Education Press mathematics curriculum, formalize
 
 | Repository | What it is |
 |---|---|
-| [wenje-codes](https://github.com/wenje-ma/wenje-codes) | Tkinter-driven Python utilities for Markdown/PDF: `` fixing, merging, OCR, PDF splitting, text extraction, md→pdf |
+| [wenje-codes](https://github.com/wenje-ma/wenje-codes) | Tkinter-driven Python utilities for Markdown/PDF: `\left\right` fixing, merging, OCR, PDF splitting, text extraction, md→pdf |
 | [wenjemaths](https://github.com/wenje-ma/wenjemaths) | Math tutorials & walkthroughs (work in progress) |
 | [metropolis](https://github.com/wenje-ma/metropolis) | Customized fork of the Metropolis Beamer theme — Quarto demo + CJK support |
 
