@@ -1,105 +1,108 @@
 # Wenje Ma
 
+<div align="center">
+
 ![](https://img.shields.io/badge/INFJ-555555?style=flat-square)
 
-<table>
-<tr>
-<td valign="top" width="62%" style="border:none">
+</div>
 
-Undergraduate at **Beijing Institute of Technology (BIT)**, School of Mathematics and Statistics & Teli Academy — **Mathematics and Applied Mathematics, Qiang-Ji (Strong Foundation) Program**.
+Hi there! I'm **Wenje Ma**, an undergraduate at the **School of Mathematics and Statistics**, **Beijing Institute of Technology (BIT)**, studying **statistics and computation**.
 
-My research objective is to extract the maximum information from a minimum number of experiments, at the intersection of statistics and computation.
+<div align="center">
 
-</td>
-<td width="38%" align="center" style="border:none">
 <img src="wenje-ma.png" width="260" alt="Wenje Ma">
-</td>
-</tr>
-</table>
 
-## Research Interests
+</div>
 
-- Design of Experiments (DoE)
-- Space-filling designs for computer experiments (MaxPro, maximin, Latin hypercube, and uniform designs)
-- Bayesian optimization
-- Constrained black-box optimization
-- Multi-fidelity optimization (low/high-fidelity surrogates, Co-Kriging / KOH)
-- Feasible-region boundary and level-set learning under expensive constraints
-- Gaussian process regression, EBLUP, and conjugate Bayesian inference
+## What I study
 
-<div align="center"> 
+<div align="center">
 
 ![](https://img.shields.io/badge/Design_of_Experiments-006E4C?style=flat-square) ![](https://img.shields.io/badge/Space_filling_Designs-00875F?style=flat-square) ![](https://img.shields.io/badge/Bayesian_Optimization-00A86B?style=flat-square) ![](https://img.shields.io/badge/Multi_fidelity_Optimization-00C896?style=flat-square) ![](https://img.shields.io/badge/Constrained_Black_box-00E5A0?style=flat-square)
 
 </div>
 
-## Featured Projects
+## My projects
 
-### [singapore](https://github.com/wenje-ma/singapore) — Multi-Fidelity Bayesian Optimization `Research Project`
+### [singapore](https://github.com/wenje-ma/singapore) — Multi-fidelity Bayesian optimization `research project`
 
-*Bayesian Optimization Based on Multi-Fidelity Data* (advisor: [Dianpeng Wang](https://github.com/wdp708), BIT, 2024). An ablatable R pipeline — MaxPro design, sequential design, nested (multi-fidelity) design, and expected improvement — for optimizing expensive black-box functions under a 15-evaluation high-fidelity-equivalent budget, with KOH fusion and M0/S1/S2 ablation controls. The key finding is that **fusion is the decisive component**: screening never helped, and a few fused high-fidelity points outperform many unfused ones.
+*Bayesian optimization based on multi-fidelity data* (advisor: [Dianpeng Wang](https://github.com/wdp708), BIT, 2024).
 
-### [ed4dse](https://github.com/wenje-ma/ed4dse) — Experimental Design for Data Science and Engineering `Completed`
+<div align="center">
 
-A complete computational reproduction of **V. Roshan Joseph's** textbook (Chapman & Hall/CRC, 2026): 79 runnable R scripts covering all 11 chapters (kriging, space-filling designs, support points, screening, sequential design, calibration, data subsampling), every figure in PDF + SVG, cached results, and three locally maintained companion packages (SFDesign, mined, support).
-
-### [dace](https://github.com/wenje-ma/dace) — The Design and Analysis of Computer Experiments `Core Reading`
-
-Close-reading notes with full derivations for **Santner–Williams–Notz** (Springer, 2nd ed.): GP models (§2.2), BLUP/EBLUP (§3.2–3.3), and expected improvement (§6.3.4) — the theory my thesis builds on.
-
-## All Public Repositories
-
-### University course notes — pure mathematics
-
-Bilingual (Chinese/English) lecture notes with fully worked weekly homework, written in Markdown + LaTeX. All follow the same format: a single `notes.md` of bold-tagged definitions and theorems, plus `homework/weekN.md` with problems and complete solutions.
-
-| Repository | Subject | Scale |
-|---|---|---|
-| [mathematical-analysis](https://github.com/wenje-ma/mathematical-analysis) | Mathematical analysis (real numbers → Fourier series) | 55 sections · 36 weeks |
-| [advenced-algebra](https://github.com/wenje-ma/advenced-algebra) | Advanced (linear) algebra, following Qiu Weisheng | 8 chapters · 42 weeks |
-| [abstract-algebra](https://github.com/wenje-ma/abstract-algebra) | Abstract algebra, following Deng & Zhu | 10 chapters · 26 weeks |
-| [complex-analysis](https://github.com/wenje-ma/complex-analysis) | Complex analysis (Cauchy → Picard) | 22 sections · 25 weeks |
-| [real-analysis](https://github.com/wenje-ma/real-analysis) | Measure theory, following Zhang Xicheng & Folland | 11 chapters · 12 weeks |
-| [topology](https://github.com/wenje-ma/topology) | Point-set topology, following McMullen (Harvard 131) | §2–§7, §11 · 22 weeks |
-| [ordinary-differential-equations](https://github.com/wenje-ma/ordinary-differential-equations) | ODEs, textbook-numbered sections | 30 sections · 30 weeks |
-| [differential-geometry](https://github.com/wenje-ma/differential-geometry) | Differential geometry | notes + readings |
-| [functional-analysis](https://github.com/wenje-ma/functional-analysis) | Functional analysis | reading notes |
-| [partial-differential-equations](https://github.com/wenje-ma/partial-differential-equations) | Partial differential equations | notes + readings |
-
-### University course notes — statistics & computing
-
-| Repository | Subject | Scale |
-|---|---|---|
-| [probability](https://github.com/wenje-ma/probability) | Measure-theoretic probability, following Durrett | 10 chapters · 14 weeks |
-| [mathematical-statistics](https://github.com/wenje-ma/mathematical-statistics) | Estimation & hypothesis testing (BIT textbook) | 8 chapters · 18 weeks |
-| [numerical-calculation-methods](https://github.com/wenje-ma/numerical-calculation-methods) | Numerical analysis (direct/iterative methods, interpolation, quadrature) | 8 chapters · 8 weeks |
-
-### K-12 mathematics — the full PEP curriculum
-
-Every week of China's People's Education Press mathematics curriculum, formalized into definition-first notes with fully solved exercises, R-generated SVG/PDF figures, and complete English translations.
-
-| Repository | Curriculum | Scale |
-|---|---|---|
-| [primary-mathematics](https://github.com/wenje-ma/primary-mathematics) | Elementary, grades 1–6 (12 volumes) | 105 weeks · 22 figures |
-| [junior-mathematics](https://github.com/wenje-ma/junior-mathematics) | Junior-high, grades 7–9 (6 volumes) | 175 weeks · 205 figures |
-| [senior-mathematics](https://github.com/wenje-ma/senior-mathematics) | Senior-high, PEP A 2019 (5 volumes) | 95 weeks · 340 figures |
-
-### Tools & misc
-
-| Repository | What it is |
-|---|---|
-| [wenje-codes](https://github.com/wenje-ma/wenje-codes) | Tkinter-driven Python utilities for Markdown/PDF: `\left\right` fixing, merging, OCR, PDF splitting, text extraction, md→pdf |
-| [wenjemaths](https://github.com/wenje-ma/wenjemaths) | Math tutorials & walkthroughs (work in progress) |
-| [metropolis](https://github.com/wenje-ma/metropolis) | Customized fork of the Metropolis Beamer theme — Quarto demo + CJK support |
-
-## Tech Stack
-
-<div align="center"> 
-
-![](https://img.shields.io/badge/R-276DC3?style=flat-square&logo=r&logoColor=white) ![](https://img.shields.io/badge/Rcpp-00427D?style=flat-square&logo=cplusplus&logoColor=white) ![](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![](https://img.shields.io/badge/Tkinter-FFD43B?style=flat-square&logo=python&logoColor=black) ![](https://img.shields.io/badge/LaTeX-008080?style=flat-square&logo=latex&logoColor=white) ![](https://img.shields.io/badge/Quarto-39729E?style=flat-square&logo=quarto&logoColor=white) ![](https://img.shields.io/badge/R_Markdown-75AADB?style=flat-square&logo=rstudioide&logoColor=white) ![](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white) ![](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![](https://img.shields.io/badge/Markdown-000000?style=flat-square&logo=markdown&logoColor=white)
+<img src="https://cdn.jsdelivr.net/gh/wenje-ma/singapore@main/figures/6.svg" width="420" alt="Full pipeline vs. no screening, no fusion, blank, in 1-D, 2-D, 8-D">
 
 </div>
 
-**R** is my research language — designs, GP/KOH surrogates, BO pipelines, with Rcpp C++ where performance matters. **Python** handles scripting and tooling. **LaTeX/Beamer/Markdown** carries the notes and decks.
+**Fusion is the key piece**; in high dimensions, even fusion stops working.
+
+### [ed4dse](https://github.com/wenje-ma/ed4dse) — Experimental design for data science and engineering `done`
+
+V. Roshan Joseph's textbook (Chapman & Hall/CRC, 2026), redone in R: 79 scripts, 11 chapters, figures PDF + SVG, three local packages (`SFDesign`, `mined`, `support`).
+
+### [dace](https://github.com/wenje-ma/dace) — The design and analysis of computer experiments `reading notes`
+
+Notes on Santner–Williams–Notz (Springer, 2nd ed.): GP models, BLUP/EBLUP, expected improvement, derivations written out.
+
+### [states-python](https://github.com/wenje-ma/states-python) — CUMCM 2022 Problem C `competition`
+
+Ancient glass composition and weathering: Python code, paper, slides, references.
+
+## Course notes
+
+Weekly notes and worked solutions in `homework/`, course material in `textbooks/`.
+
+### Pure math
+
+| Repo | Topic | Weeks |
+|---|---|---|
+| [mathematical-analysis](https://github.com/wenje-ma/mathematical-analysis) | Mathematical analysis | 24 |
+| [advenced-algebra](https://github.com/wenje-ma/advenced-algebra) | Advanced linear algebra, Qiu Weisheng | 24 |
+| [abstract-algebra](https://github.com/wenje-ma/abstract-algebra) | Abstract algebra, Deng & Zhu | 12 |
+| [complex-analysis](https://github.com/wenje-ma/complex-analysis) | Complex analysis | 12 |
+| [real-analysis](https://github.com/wenje-ma/real-analysis) | Measure theory, Zhang Xicheng & Folland | 12 |
+| [topology](https://github.com/wenje-ma/topology) | Point-set topology, slides + past exams | 12 |
+| [ordinary-differential-equations](https://github.com/wenje-ma/ordinary-differential-equations) | ODEs | 12 |
+| [differential-geometry](https://github.com/wenje-ma/differential-geometry) | Differential geometry | 12 |
+| [functional-analysis](https://github.com/wenje-ma/functional-analysis) | Functional analysis | 12 |
+| [partial-differential-equations](https://github.com/wenje-ma/partial-differential-equations) | PDE notes + problem sets | WIP |
+
+### Stats and computing
+
+| Repo | Topic | Weeks |
+|---|---|---|
+| [probability](https://github.com/wenje-ma/probability) | Probability, Durrett | 12 |
+| [mathematical-statistics](https://github.com/wenje-ma/mathematical-statistics) | Estimation and hypothesis testing | 12 |
+| [numerical-calculation-methods](https://github.com/wenje-ma/numerical-calculation-methods) | Numerical analysis | 12 |
+
+### School math (K-12)
+
+| Repo | Topic | Weeks |
+|---|---|---|
+| [primary-mathematics](https://github.com/wenje-ma/primary-mathematics) | Grades 1–6, 12 volumes | 144 |
+| [junior-mathematics](https://github.com/wenje-ma/junior-mathematics) | Grades 7–9, 6 volumes | 72 |
+| [senior-mathematics](https://github.com/wenje-ma/senior-mathematics) | High school, PEP A 2019, 5 volumes | 60 |
+
+## Lean
+
+| Repo | Topic |
+|---|---|
+| [mathematics-in-lean](https://github.com/wenje-ma/mathematics-in-lean) | Mathlib tutorial fork; solutions in `MIL_solutions.lean` |
+| [mathlib4](https://github.com/wenje-ma/mathlib4) | Fork of mathlib4 |
+
+## Small tools
+
+| Repo | Topic |
+|---|---|
+| [mdmath](https://github.com/wenje-ma/mdmath) (old: [anki-mdmath](https://github.com/wenje-ma/anki-mdmath)) | Anki add-on: Markdown + `$...$` math, KaTeX-rendered |
+| [wenje-beamer](https://github.com/wenje-ma/wenje-beamer) | Beamer theme, Metropolis-based, demo deck + logo |
+
+## Tech stack
+
+<div align="center">
+
+![](https://img.shields.io/badge/R-276DC3?style=flat-square&logo=r&logoColor=white) ![](https://img.shields.io/badge/Rcpp-00427D?style=flat-square&logo=cplusplus&logoColor=white) ![](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![](https://img.shields.io/badge/CSS-1572B6?style=flat-square&logo=css&logoColor=white) ![](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white) ![](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white) ![](https://img.shields.io/badge/SciPy-2CBE31?style=flat-square&logo=scipy&logoColor=white) ![](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=black) ![](https://img.shields.io/badge/LaTeX-008080?style=flat-square&logo=latex&logoColor=white) ![](https://img.shields.io/badge/Quarto-39729E?style=flat-square&logo=quarto&logoColor=white) ![](https://img.shields.io/badge/Markdown-000000?style=flat-square&logo=markdown&logoColor=white) ![](https://img.shields.io/badge/SVG-FFB13B?style=flat-square&logo=svg&logoColor=black) ![](https://img.shields.io/badge/JSON-000000?style=flat-square&logo=json&logoColor=white) ![](https://img.shields.io/badge/R_Markdown-75AADB?style=flat-square&logo=rstudioide&logoColor=white) ![](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white) ![](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![](https://img.shields.io/badge/Tkinter-FFD43B?style=flat-square&logo=python&logoColor=black)
+
+</div>
 
 <p align="center"><sub>© 2026 Wenje Ma</sub></p>
